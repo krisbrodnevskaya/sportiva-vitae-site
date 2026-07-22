@@ -1,11 +1,10 @@
 import React, { useState } from 'react';
-import { ChevronDown, CheckCircle, MapPin, Calendar, DollarSign, Users } from 'lucide-react';
+import { ChevronDown, CheckCircle, Calendar, Users } from 'lucide-react';
 
 export default function SportivaVitaeSite() {
   const [expandedFaq, setExpandedFaq] = useState(null);
   const [activeRetreat, setActiveRetreat] = useState('vitae');
   const [emailInput, setEmailInput] = useState('');
-  const [depositAmount, setDepositAmount] = useState(1400);
 
   const retreats = {
     vitae: {
