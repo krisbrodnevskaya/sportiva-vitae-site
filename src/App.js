@@ -145,7 +145,7 @@ export default function SportivaVitaeSite() {
           Sportiva Vitae
         </h1>
         <div style={{ display: 'flex', gap: '30px' }}>
-          <a href="#vitae" onClick={() => setActiveRetreat('vitae')} style={{ 
+<button onClick={() => setActiveRetreat('vitae')} style={{ background: 'none', border: 'none', cursor: 'pointer', ...rest of styles }}>
             color: activeRetreat === 'vitae' ? '#2c2c2c' : '#9b8b7e', 
             textDecoration: 'none', 
             fontSize: '14px',
@@ -153,7 +153,7 @@ export default function SportivaVitaeSite() {
           }}>
             Vitae Immersions
           </a>
-          <a href="#sportiva" onClick={() => setActiveRetreat('sportiva')} style={{ 
+<button onClick={() => setActiveRetreat('vitae')} style={{ background: 'none', border: 'none', cursor: 'pointer', ...rest of styles }}>
             color: activeRetreat === 'sportiva' ? '#2c2c2c' : '#9b8b7e', 
             textDecoration: 'none', 
             fontSize: '14px',
@@ -446,9 +446,9 @@ export default function SportivaVitaeSite() {
           © 2026 Sportiva Vitae. All rights reserved.
         </p>
         <div style={{ display: 'flex', gap: '24px', justifyContent: 'center' }}>
-          <a href="#" style={{ color: '#c4b5a8', textDecoration: 'none' }}>Privacy</a>
-          <a href="#" style={{ color: '#c4b5a8', textDecoration: 'none' }}>Terms</a>
-          <a href="#" style={{ color: '#c4b5a8', textDecoration: 'none' }}>Contact</a>
+          <span style={{ color: '#c4b5a8', cursor: 'pointer' }}>Privacy</span>
+<span style={{ color: '#c4b5a8', cursor: 'pointer' }}>Terms</span>
+<span style={{ color: '#c4b5a8', cursor: 'pointer' }}>Contact</span>
         </div>
       </footer>
 
