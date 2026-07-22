@@ -144,24 +144,30 @@ export default function SportivaVitaeSite() {
         <h1 style={{ fontSize: '24px', fontWeight: '600', color: '#2c2c2c', margin: 0 }}>
           Sportiva Vitae
         </h1>
-        <div style={{ display: 'flex', gap: '30px' }}>
-<button onClick={() => setActiveRetreat('vitae')} style={{ background: 'none', border: 'none', cursor: 'pointer', ...rest of styles }}>
-            color: activeRetreat === 'vitae' ? '#2c2c2c' : '#9b8b7e', 
-            textDecoration: 'none', 
-            fontSize: '14px',
-            fontWeight: activeRetreat === 'vitae' ? '600' : '400'
-          }}>
-            Vitae Immersions
-          </a>
-<button onClick={() => setActiveRetreat('vitae')} style={{ background: 'none', border: 'none', cursor: 'pointer', ...rest of styles }}>
-            color: activeRetreat === 'sportiva' ? '#2c2c2c' : '#9b8b7e', 
-            textDecoration: 'none', 
-            fontSize: '14px',
-            fontWeight: activeRetreat === 'sportiva' ? '600' : '400'
-          }}>
-            Sportiva Retreats
-          </a>
-        </div>
+      <div style={{ display: 'flex', gap: '30px' }}>
+  <button onClick={() => setActiveRetreat('vitae')} style={{ 
+    color: activeRetreat === 'vitae' ? '#2c2c2c' : '#9b8b7e', 
+    textDecoration: 'none', 
+    fontSize: '14px',
+    fontWeight: activeRetreat === 'vitae' ? '600' : '400',
+    background: 'none',
+    border: 'none',
+    cursor: 'pointer'
+  }}>
+    Vitae Immersions
+  </button>
+  <button onClick={() => setActiveRetreat('sportiva')} style={{ 
+    color: activeRetreat === 'sportiva' ? '#2c2c2c' : '#9b8b7e', 
+    textDecoration: 'none', 
+    fontSize: '14px',
+    fontWeight: activeRetreat === 'sportiva' ? '600' : '400',
+    background: 'none',
+    border: 'none',
+    cursor: 'pointer'
+  }}>
+    Sportiva Retreats
+  </button>
+</div>
       </nav>
 
       {/* Hero Section */}
